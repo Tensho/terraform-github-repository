@@ -29,6 +29,7 @@ Use a [fine-grained personal access token](https://github.com/settings/personal-
 
 * **Repository access**: All repositories (required to create new repositories)
 * **Repository permissions** → **Administration**: Read and write (create, delete, rulesets)
+* **Repository permissions** → **Environments**: Read and write (environment variables)
 * **Repository permissions** → **Issues**: Read and write (labels)
 * **Organization permissions** → **Members**: Read and write (test teams)
 
@@ -57,6 +58,12 @@ terraform test -verbose
 
 ```shell
 cd modules/autolinks
+terraform init
+terraform test -verbose
+```
+
+```shell
+cd modules/environments
 terraform init
 terraform test -verbose
 ```
