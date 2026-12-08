@@ -56,6 +56,12 @@ terraform test -verbose
 ```
 
 ```shell
+cd modules/autolinks
+terraform init
+terraform test -verbose
+```
+
+```shell
 cd modules/labels
 terraform init
 terraform test -verbose

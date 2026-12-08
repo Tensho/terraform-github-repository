@@ -32,6 +32,7 @@ jobs:
           - modules/actions
           - modules/access
           - modules/labels
+          - modules/autolinks
     steps:
       - uses: actions/checkout@v5
         with:
