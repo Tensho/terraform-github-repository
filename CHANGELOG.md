@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.0](https://github.com/Tensho/terraform-github-repository/compare/v1.5.0...v1.6.0) (2026-12-08)
+
+
+### Features
+
+* **autolinks:** manage autolink references ([#13](https://github.com/Tensho/terraform-github-repository/issues/13)) ([9d67fad](https://github.com/Tensho/terraform-github-repository/commit/9d67faddda2298561d3b371c4e9a82e753f7e091))
+* **environments:** manage deployment environments ([#12](https://github.com/Tensho/terraform-github-repository/issues/12)) ([118267c](https://github.com/Tensho/terraform-github-repository/commit/118267c9c6b341ce2d8691d67d5776e9df622afd))
+
 ## [1.5.0](https://github.com/Tensho/terraform-github-repository/compare/v1.4.0...v1.5.0) (2026-11-17)
 
 
