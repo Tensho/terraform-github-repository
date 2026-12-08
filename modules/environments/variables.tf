@@ -4,7 +4,7 @@ variable "repository" {
 }
 
 variable "environments" {
-  description = "Environment names mapped to their protection rules, deployment branch and tag patterns, and Actions variables. Reviewers are user and team IDs. Branch and tag patterns apply only when `deployment_branch_policy.custom_branch_policies` is `true`."
+  description = "Environment names mapped to their protection rules, deployment branch and tag patterns, and Actions variables. Reviewers are user and team IDs. Branch and tag patterns require `deployment_branch_policy.custom_branch_policies` to be `true`."
   type = map(object({
     wait_timer          = optional(number)
     can_admins_bypass   = optional(bool)
@@ -25,4 +25,13 @@ variable "environments" {
     variables       = optional(map(string), {})
   }))
   default = {}
+
+  validation {
+    condition = alltrue([
+      for environment in values(var.environments) :
+      length(environment.branch_patterns) + length(environment.tag_patterns) == 0 || try(environment.deployment_branch_policy.custom_branch_policies, false) == true
+    ])
+
+    error_message = "Branch and tag patterns require deployment_branch_policy.custom_branch_policies to be true."
+  }
 }

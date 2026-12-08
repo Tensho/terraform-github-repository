@@ -30,6 +30,24 @@ run "required_attributes" {
   }
 }
 
+run "patterns_without_custom_branch_policies" {
+  command = plan
+
+  variables {
+    repository = run.setup_repository.name
+
+    environments = {
+      "patterns-without-custom-branch-policies" = {
+        branch_patterns = ["main"]
+      }
+    }
+  }
+
+  expect_failures = [
+    var.environments,
+  ]
+}
+
 run "all_attributes" {
   variables {
     repository = run.setup_repository.name
