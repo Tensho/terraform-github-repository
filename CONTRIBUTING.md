@@ -28,7 +28,7 @@ export GITHUB_TOKEN=<REDACTED>
 Use a [fine-grained personal access token](https://github.com/settings/personal-access-tokens) with:
 
 * **Repository access**: All repositories (required to create new repositories)
-* **Repository permissions** → **Administration**: Read and write (create, delete, rulesets)
+* **Repository permissions** → **Administration**: Read and write (create, delete, rulesets, deploy keys)
 * **Repository permissions** → **Environments**: Read and write (environment variables)
 * **Repository permissions** → **Issues**: Read and write (labels)
 * **Organization permissions** → **Members**: Read and write (test teams)
@@ -58,6 +58,12 @@ terraform test -verbose
 
 ```shell
 cd modules/autolinks
+terraform init
+terraform test -verbose
+```
+
+```shell
+cd modules/deploy-keys
 terraform init
 terraform test -verbose
 ```
