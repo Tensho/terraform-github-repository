@@ -35,6 +35,7 @@ jobs:
           - modules/autolinks
           - modules/environments
           - modules/variables
+          - modules/deploy-keys
     steps:
       - uses: actions/checkout@v5
         with:
