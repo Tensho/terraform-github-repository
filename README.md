@@ -7,7 +7,7 @@ Terraform module to manage [GitHub](https://github.com) repository resources.
 ```hcl
 module "repository" {
   source  = "Tensho/repository/github"
-  version = "~> 1.6"
+  version = "~> 1.7"
 
   name        = "example"
   description = "Example repository managed by Terraform"

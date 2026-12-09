@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/Tensho/terraform-github-repository/compare/v1.6.0...v1.7.0) (2026-12-09)
+
+
+### Features
+
+* **variables:** manage actions variables ([#16](https://github.com/Tensho/terraform-github-repository/issues/16)) ([f55f058](https://github.com/Tensho/terraform-github-repository/commit/f55f05899b27ce72ba6c034841c3e6f98b6ec51a))
+
 ## [1.6.0](https://github.com/Tensho/terraform-github-repository/compare/v1.5.0...v1.6.0) (2026-12-08)
 
 
