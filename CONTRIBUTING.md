@@ -32,6 +32,7 @@ Use a [fine-grained personal access token](https://github.com/settings/personal-
 * **Repository permissions** → **Environments**: Read and write (environment variables)
 * **Repository permissions** → **Issues**: Read and write (labels)
 * **Repository permissions** → **Variables**: Read and write (Actions variables)
+* **Repository permissions** → **Webhooks**: Read and write (webhooks)
 * **Organization permissions** → **Members**: Read and write (test teams)
 
 ## Testing
@@ -83,6 +84,12 @@ terraform test -verbose
 
 ```shell
 cd modules/variables
+terraform init
+terraform test -verbose
+```
+
+```shell
+cd modules/webhooks
 terraform init
 terraform test -verbose
 ```
