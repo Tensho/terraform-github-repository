@@ -31,6 +31,7 @@ Use a [fine-grained personal access token](https://github.com/settings/personal-
 * **Repository permissions** → **Administration**: Read and write (create, delete, rulesets)
 * **Repository permissions** → **Environments**: Read and write (environment variables)
 * **Repository permissions** → **Issues**: Read and write (labels)
+* **Repository permissions** → **Variables**: Read and write (Actions variables)
 * **Organization permissions** → **Members**: Read and write (test teams)
 
 ## Testing
@@ -76,6 +77,12 @@ terraform test -verbose
 
 ```shell
 cd modules/rulesets
+terraform init
+terraform test -verbose
+```
+
+```shell
+cd modules/variables
 terraform init
 terraform test -verbose
 ```

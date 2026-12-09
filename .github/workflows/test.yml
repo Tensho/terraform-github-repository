@@ -34,6 +34,7 @@ jobs:
           - modules/labels
           - modules/autolinks
           - modules/environments
+          - modules/variables
     steps:
       - uses: actions/checkout@v5
         with:
@@ -45,6 +46,7 @@ jobs:
           owner: ${{ vars.GH_OWNER }}
           app-id: ${{ secrets.GH_APP_ID }}
           private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          permission-actions-variables: write
           permission-administration: write
           permission-environments: write
           permission-issues: write
