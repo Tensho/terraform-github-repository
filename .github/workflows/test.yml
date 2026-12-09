@@ -34,6 +34,7 @@ jobs:
           - modules/labels
           - modules/autolinks
           - modules/environments
+          - modules/webhooks
     steps:
       - uses: actions/checkout@v5
         with:
@@ -49,6 +50,7 @@ jobs:
           permission-environments: write
           permission-issues: write
           permission-members: write
+          permission-repository-hooks: write
 
       - uses: hashicorp/setup-terraform@v3
         with:
