@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/Tensho/terraform-github-repository/compare/v1.7.0...v1.8.0) (2026-12-14)
+
+
+### Features
+
+* **webhooks:** manage repository webhooks ([#17](https://github.com/Tensho/terraform-github-repository/issues/17)) ([bf010e2](https://github.com/Tensho/terraform-github-repository/commit/bf010e2779320e76bae6435f2f59e5ea1b443790))
+
 ## [1.7.0](https://github.com/Tensho/terraform-github-repository/compare/v1.6.0...v1.7.0) (2026-12-09)
 
 
