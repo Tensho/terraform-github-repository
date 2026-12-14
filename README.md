@@ -21,7 +21,7 @@ module "repository" {
 
 module "rulesets" {
   source  = "Tensho/repository/github//modules/rulesets"
-  version = "~> 1.0"
+  version = "~> 1.7"
 
   repository = module.repository.name
 
